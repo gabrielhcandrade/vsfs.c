@@ -1,4 +1,4 @@
-# 📁 Micro Sistema de Arquivos (vsfs) - Projeto 1
+# 📁 Micro Sistema de Arquivos (vsfs)
 
 Este projeto é uma implementação didática de um **Very Simple File System (vsfs)** desenvolvida em **C**. O objetivo é simular as estruturas fundamentais de um sistema de arquivos utilizando um único arquivo binário (`disco.img`) como abstração de um disco físico.
 
@@ -107,7 +107,7 @@ Esse arquivo representa o disco virtual do sistema de arquivos.
 Seu tamanho será de aproximadamente:
 
 ```text
-262 KB
+258 KB
 ```
 
 (64 blocos de 4 KB + estruturas de metadados)
